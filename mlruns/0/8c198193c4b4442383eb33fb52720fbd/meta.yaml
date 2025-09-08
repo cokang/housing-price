@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/8c198193c4b4442383eb33fb52720fbd/artifacts
+end_time: 1757146664029
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8c198193c4b4442383eb33fb52720fbd
+run_name: secretive-ox-136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146657976
+status: 3
+tags: []
+user_id: nezam

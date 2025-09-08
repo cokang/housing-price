@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/e0efd6847e24479cb6365f43efd6b57d/artifacts
+end_time: 1757146928333
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e0efd6847e24479cb6365f43efd6b57d
+run_name: glamorous-crow-278
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146921634
+status: 3
+tags: []
+user_id: nezam

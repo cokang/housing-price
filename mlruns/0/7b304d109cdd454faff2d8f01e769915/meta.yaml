@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/7b304d109cdd454faff2d8f01e769915/artifacts
+end_time: 1757146694004
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b304d109cdd454faff2d8f01e769915
+run_name: learned-shoat-184
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146688033
+status: 3
+tags: []
+user_id: nezam

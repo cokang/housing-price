@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/bb3d08f4bb094b72889bfca0d8616450/artifacts
+end_time: 1757147018973
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bb3d08f4bb094b72889bfca0d8616450
+run_name: efficient-turtle-1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757147012620
+status: 3
+tags: []
+user_id: nezam

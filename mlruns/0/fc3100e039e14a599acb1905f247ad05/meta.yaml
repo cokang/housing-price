@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/fc3100e039e14a599acb1905f247ad05/artifacts
+end_time: 1757146670125
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fc3100e039e14a599acb1905f247ad05
+run_name: stylish-dolphin-756
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146664032
+status: 3
+tags: []
+user_id: nezam

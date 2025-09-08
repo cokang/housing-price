@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/3494d5992082443c84bd8c9d1b13dc3a/artifacts
+end_time: 1757146980779
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3494d5992082443c84bd8c9d1b13dc3a
+run_name: blushing-rook-457
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146974448
+status: 3
+tags: []
+user_id: nezam

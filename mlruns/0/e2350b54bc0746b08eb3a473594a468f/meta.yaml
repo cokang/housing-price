@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/e2350b54bc0746b08eb3a473594a468f/artifacts
+end_time: 1757146590712
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e2350b54bc0746b08eb3a473594a468f
+run_name: traveling-goose-828
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146584091
+status: 3
+tags: []
+user_id: nezam

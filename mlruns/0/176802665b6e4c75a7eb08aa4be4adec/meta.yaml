@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/176802665b6e4c75a7eb08aa4be4adec/artifacts
+end_time: 1757147000156
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 176802665b6e4c75a7eb08aa4be4adec
+run_name: welcoming-cub-980
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146993505
+status: 3
+tags: []
+user_id: nezam

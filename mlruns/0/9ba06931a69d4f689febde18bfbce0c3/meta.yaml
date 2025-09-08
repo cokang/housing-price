@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/9ba06931a69d4f689febde18bfbce0c3/artifacts
+end_time: 1757146603201
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9ba06931a69d4f689febde18bfbce0c3
+run_name: unequaled-loon-728
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146596979
+status: 3
+tags: []
+user_id: nezam

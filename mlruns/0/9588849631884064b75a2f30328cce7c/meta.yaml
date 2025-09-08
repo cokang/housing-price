@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/9588849631884064b75a2f30328cce7c/artifacts
+end_time: 1757147031352
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9588849631884064b75a2f30328cce7c
+run_name: youthful-jay-776
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757147025167
+status: 3
+tags: []
+user_id: nezam

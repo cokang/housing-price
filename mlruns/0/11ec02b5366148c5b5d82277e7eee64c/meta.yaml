@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/11ec02b5366148c5b5d82277e7eee64c/artifacts
+end_time: 1757147006486
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 11ec02b5366148c5b5d82277e7eee64c
+run_name: salty-grouse-875
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757147000159
+status: 3
+tags: []
+user_id: nezam

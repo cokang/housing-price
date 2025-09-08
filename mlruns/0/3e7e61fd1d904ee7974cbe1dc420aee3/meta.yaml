@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/3e7e61fd1d904ee7974cbe1dc420aee3/artifacts
+end_time: 1757146688030
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3e7e61fd1d904ee7974cbe1dc420aee3
+run_name: bright-auk-974
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146682120
+status: 3
+tags: []
+user_id: nezam

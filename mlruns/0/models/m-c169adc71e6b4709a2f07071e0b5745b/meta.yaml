@@ -1,0 +1,10 @@
+artifact_location: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/models/m-c169adc71e6b4709a2f07071e0b5745b/artifacts
+creation_timestamp: 1757146676053
+experiment_id: '0'
+last_updated_timestamp: 1757146682113
+model_id: m-c169adc71e6b4709a2f07071e0b5745b
+model_type: null
+name: ElasticNet
+source_run_id: 23362068827d462888cea6a940dcece5
+status: 2
+status_message: null

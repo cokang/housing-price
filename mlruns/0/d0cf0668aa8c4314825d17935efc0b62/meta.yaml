@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/nezam/learn_ml/udemy/housing-price/mlruns/0/d0cf0668aa8c4314825d17935efc0b62/artifacts
+end_time: 1757146941354
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d0cf0668aa8c4314825d17935efc0b62
+run_name: enchanting-fowl-191
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757146934677
+status: 3
+tags: []
+user_id: nezam
